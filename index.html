@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow" />
+  <title>Kebijakan Privasi — Quman</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --muted: #5c5c5c;
+      --accent: #0b6e4f;
+      --border: #e2e2e2;
+      --card: #f7f9f8;
+      --maxw: 820px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121414;
+        --fg: #e8eae9;
+        --muted: #9aa0a0;
+        --accent: #3ddc97;
+        --border: #2a2d2d;
+        --card: #1a1d1d;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 32px 20px 72px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 8px; }
+    h1 { font-size: 1.7rem; margin: 0 0 4px; }
+    h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--accent); }
+    h3 { font-size: 1.02rem; margin: 20px 0 4px; }
+    p, li { color: var(--fg); }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+    a { color: var(--accent); }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 14px 0;
+    }
+    .lang-toggle {
+      display: inline-flex; gap: 0; border: 1px solid var(--border);
+      border-radius: 999px; overflow: hidden; margin-top: 14px;
+    }
+    .lang-toggle button {
+      border: 0; background: transparent; color: var(--muted);
+      padding: 7px 18px; font-size: 0.9rem; cursor: pointer; font-weight: 600;
+    }
+    .lang-toggle button.active { background: var(--accent); color: #fff; }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+    footer { margin-top: 48px; border-top: 1px solid var(--border); padding-top: 16px; }
+    code { background: var(--card); padding: 1px 6px; border-radius: 5px; font-size: 0.88em; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Kebijakan Privasi — Quman</h1>
+      <p class="muted">Terakhir diperbarui: 21 November 2026 · Last updated: November 21, 2026</p>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-id" class="active" onclick="setLang('id')">Bahasa Indonesia</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ===================== BAHASA INDONESIA ===================== -->
+    <section data-lang="id" class="visible">
+      <h2>1. Pendahuluan</h2>
+      <p>Quman ("Aplikasi") adalah aplikasi edukasi kebersihan interaktif dengan simulasi pemindai kuman (AR / mikroskop), pertempuran Penjaga Kesehatan, ensiklopedia mikroba (<em>Germpedia</em>), serta pengaturan skenario oleh orang tua yang dikembangkan oleh <strong>devQ</strong> ("kami"). Kebijakan Privasi ini menjelaskan informasi apa yang diproses saat kamu memakai Aplikasi, untuk apa informasi itu dipakai, dan pilihan yang kamu miliki. Dengan memakai Aplikasi, kamu menyetujui kebijakan ini.</p>
+
+      <h2>2. Ringkasan</h2>
+      <ul>
+        <li>Aplikasi tidak memerlukan akun atau login.</li>
+        <li>Kami tidak meminta nama, email, nomor telepon, atau identitas pribadi lain untuk memakai Aplikasi.</li>
+        <li>Kamera bersifat opsional (nonaktif secara bawaan) dan seluruh pemrosesan gambar dilakukan <strong>100% lokal di perangkatmu</strong> — tidak ada foto atau video yang diunggah ke server kami.</li>
+        <li>Aplikasi menampilkan iklan dari pihak ketiga (<strong>Google AdMob</strong>) dan menggunakan layanan <strong>Firebase</strong> untuk analitik anonim &amp; pembaruan aplikasi (lihat bagian 5).</li>
+        <li>Kami tidak menjual data pribadimu.</li>
+      </ul>
+
+      <h2>3. Informasi yang Kami Kumpulkan</h2>
+      <p><strong>Data yang kami kumpulkan sendiri.</strong> Kami tidak mengumpulkan atau menyimpan data pribadi pengguna di server milik kami. Karena tidak ada sistem login, kami tidak memiliki akun, profil, maupun riwayat pribadi pengguna.</p>
+      <p><strong>Data yang tersimpan di perangkatmu.</strong> Aplikasi menyimpan preferensi pengaturan secara lokal di perangkatmu, termasuk pilihan bahasa, tema tampilan, status audio on/off, status kamera live (AR), pengaturan skenario orang tua (hasil pertempuran, tingkat kepadatan kuman, area pindai, jumlah ketukan kalahkan kuman, dan percepatan gerak per ketukan), serta batas waktu jendela bebas banner sementara (10 menit). Data ini hanya berada di perangkatmu dan terhapus saat Aplikasi di-uninstall atau datanya dibersihkan.</p>
+      <p><strong>Foto yang kamu ambil.</strong> Jika kamu menekan tombol <em>Ambil Foto</em>, gambar hasil simulasi disimpan langsung ke galeri perangkatmu sendiri (album <code>Quman</code>). Kami tidak mengunggah, melihat, maupun membagikan foto tersebut.</p>
+      <p><strong>Data yang diproses oleh pihak ketiga.</strong> Layanan pihak ketiga yang tertanam di Aplikasi (seperti Google AdMob dan Firebase) dapat mengumpulkan data teknis secara otomatis, seperti informasi perangkat dan sistem operasi, alamat IP, ID iklan perangkat (Advertising ID), serta data interaksi aplikasi/iklan secara agregat (lihat bagian 5).</p>
+
+      <h2>4. Izin Aplikasi dan Penggunaannya</h2>
+      <ul>
+        <li><strong>Kamera (<code>CAMERA</code>)</strong> — opsional (nonaktif secara bawaan dan hanya dapat diaktifkan melalui Mode Orang Tua), digunakan semata-mata untuk menampilkan pratinjau kamera AR dan mendeteksi area permukaan objek secara lokal di perangkat. Tidak ada aliran video atau gambar kamera yang dikirim keluar perangkat.</li>
+        <li><strong>Penyimpanan / Galeri (<code>WRITE_EXTERNAL_STORAGE</code> pada Android 9 ke bawah)</strong> — opsional, hanya digunakan saat kamu memilih tombol <em>Ambil Foto</em> agar hasil tangkapan layar simulasi dapat disimpan ke galeri perangkatmu.</li>
+        <li><strong>Notifikasi (<code>POST_NOTIFICATIONS</code>)</strong> — opsional (Android 13+), digunakan untuk menerima notifikasi informasi umum atau pembaruan Aplikasi melalui Firebase Cloud Messaging jika kamu mengizinkannya.</li>
+        <li><strong>Akses Internet (<code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>)</strong> — digunakan untuk memuat iklan melalui Google AdMob, memeriksa pembaruan Aplikasi, layanan Firebase, serta memfasilitasi fitur ulasan di Google Play.</li>
+      </ul>
+      <p>Aplikasi tidak mengakses kontak, mikrofon (rekaman suara), lokasi GPS, log panggilan, maupun pesanmu.</p>
+
+      <h2>5. Iklan dan Layanan Pihak Ketiga</h2>
+      <p>Untuk mendukung pengembangan dan pemeliharaan Aplikasi, Quman menggunakan layanan pihak ketiga berikut:</p>
+      <ul>
+        <li><strong>Google AdMob</strong> — menampilkan iklan (termasuk iklan pembuka aplikasi, banner, interstisial saat menutup detail Germpedia, serta iklan video berbonus opsional untuk menyembunyikan banner selama 10 menit). Layanan ini dapat menggunakan ID iklan perangkat dan informasi perangkat untuk menayangkan iklan, mengukur performanya, dan mencegah penipuan.</li>
+        <li><strong>Google Firebase (Analytics, Remote Config, Cloud Messaging)</strong> — membantu kami memahami statistik penggunaan aplikasi secara anonim, memeriksa versi pembaruan, dan mengirimkan pemberitahuan umum terkait Aplikasi.</li>
+        <li><strong>Google Play In-App Review &amp; In-App Update</strong> — memfasilitasi pemberian rating/ulasan dan pembaruan Aplikasi langsung melalui layanan resmi Google Play.</li>
+      </ul>
+      <ul>
+        <li>Kebijakan Privasi Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+        <li>Cara Google menggunakan data dari aplikasi mitra: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
+        <li>Privasi &amp; Keamanan Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+      </ul>
+      <p>Untuk pengguna di Wilayah Ekonomi Eropa (EEA), Inggris, dan wilayah lain yang mewajibkannya, Aplikasi menampilkan formulir persetujuan (Google UMP) sebelum iklan ditampilkan, dan pilihan privasi dapat diubah kembali melalui menu <em>Opsi Privasi</em> di halaman Pengaturan.</p>
+
+      <h2>6. Cara Kami Menggunakan Informasi</h2>
+      <p>Informasi yang diproses digunakan semata-mata untuk menjalankan simulasi pemindai kuman &amp; ensiklopedia Germpedia di perangkatmu, menyimpan preferensi dan skenario orang tua secara lokal, menjaga stabilitas serta pembaruan Aplikasi, dan menampilkan iklan guna membiayai pengembangan Aplikasi.</p>
+
+      <h2>7. Penyimpanan dan Keamanan</h2>
+      <p>Seluruh preferensi aplikasi, pengaturan orang tua, dan pemrosesan pratinjau kamera dilakukan secara lokal di perangkatmu. Komunikasi jaringan ke layanan pihak ketiga (Google AdMob, Firebase, &amp; Google Play) menggunakan protokol terenkripsi (HTTPS). Kami berupaya menjaga keamanan Aplikasi, tetapi tidak ada metode penyimpanan atau transmisi data yang sepenuhnya bebas risiko.</p>
+
+      <h2>8. Pilihan dan Hakmu</h2>
+      <ul>
+        <li><strong>Mengelola izin sistem</strong> — kamu dapat mematikan Kamera Live kapan saja melalui Mode Orang Tua, atau mencabut izin Kamera, Penyimpanan, maupun Notifikasi melalui Setelan perangkat Android.</li>
+        <li><strong>Mengelola preferensi iklan</strong> — buka Setelan perangkat &gt; Google &gt; Iklan untuk menonaktifkan personalisasi iklan atau mereset/menghapus ID iklan perangkatmu. Di wilayah yang berlaku, kamu juga dapat mengubah persetujuan lewat menu <em>Opsi Privasi</em> di Aplikasi.</li>
+        <li><strong>Menghapus data lokal</strong> — hapus data Aplikasi melalui Setelan perangkat atau uninstall Aplikasi untuk menghapus seluruh preferensi yang tersimpan di perangkat.</li>
+        <li><strong>Hak atas data pribadi</strong> — sesuai hukum yang berlaku (misalnya UU Pelindungan Data Pribadi di Indonesia dan GDPR di Eropa), kamu dapat meminta informasi, koreksi, atau penghapusan terkait data pribadimu. Karena kami tidak menyimpan data pribadi di server kami, permintaan terkait data iklan/analitik Google dapat dikelola melalui pengaturan akun/iklan Google.</li>
+      </ul>
+
+      <h2>9. Privasi Anak &amp; Peran Orang Tua</h2>
+      <p>Quman dirancang sebagai alat bantu edukasi kebersihan yang digunakan oleh orang tua bersama anak. Akses ke pengaturan skenario dan aktivasi Kamera Live dilindungi oleh <strong>Gerbang Orang Tua (Parental Gate)</strong>. Kami tidak dengan sengaja mengumpulkan data pribadi (seperti nama, email, foto, atau lokasi) dari anak di bawah usia 13 tahun. Jika kamu orang tua atau wali dan memiliki pertanyaan atau meyakini adanya data pribadi anak yang terkirim, silakan hubungi kami agar kami dapat segera menanganinya.</p>
+
+      <h2>10. Perubahan Kebijakan</h2>
+      <p>Kami dapat memperbarui kebijakan ini dari waktu ke waktu. Versi terbaru akan ditampilkan di halaman ini beserta tanggal pembaruannya. Dengan terus memakai Aplikasi setelah perubahan, kamu dianggap menyetujui kebijakan yang diperbarui.</p>
+
+      <h2>11. Hubungi Kami</h2>
+      <p>Jika ada pertanyaan tentang kebijakan ini, hubungi:</p>
+      <p>devQ — Email: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a></p>
+    </section>
+
+    <!-- ===================== ENGLISH ===================== -->
+    <section data-lang="en">
+      <h2>1. Introduction</h2>
+      <p>Quman ("App") is an interactive hygiene education app featuring a simulated germ scanner (AR / microscope mode), Health Guardian battles, a microbe encyclopedia (<em>Germpedia</em>), and parent-controlled scenarios developed by <strong>devQ</strong> ("we"). This Privacy Policy explains what information is processed when you use the App, how it is used, and the choices you have. By using the App, you agree to this policy.</p>
+
+      <h2>2. Summary</h2>
+      <ul>
+        <li>The App does not require an account or login.</li>
+        <li>We do not ask for your name, email, phone number, or other personal identity to use the App.</li>
+        <li>The camera is optional (off by default) and all image processing runs <strong>100% locally on your device</strong> — no photos or videos are uploaded to our servers.</li>
+        <li>The App displays ads from a third party (<strong>Google AdMob</strong>) and uses <strong>Firebase</strong> for anonymous analytics &amp; app updates (see section 5).</li>
+        <li>We do not sell your personal data.</li>
+      </ul>
+
+      <h2>3. Information We Collect</h2>
+      <p><strong>Data we collect ourselves.</strong> We do not collect or store personal user data on our own servers. Because there is no login system, we have no user accounts, profiles, or personal history.</p>
+      <p><strong>Data stored on your device.</strong> The App stores your preferences locally on your device, including language, theme, audio on/off state, live camera (AR) toggle, parent scenario settings (battle outcome, germ density, scan surface preset, taps to defeat a germ, and speed boost per tap), and the temporary ad-free banner window (10 minutes). This data stays on your device and is removed when you uninstall the App or clear its data.</p>
+      <p><strong>Photos you capture.</strong> When you tap <em>Take Photo</em>, the composite simulation image is saved directly to your own device gallery (<code>Quman</code> album). We do not upload, view, or share your photos.</p>
+      <p><strong>Data processed by third parties.</strong> Third-party SDKs integrated into the App (such as Google AdMob and Firebase) may automatically collect technical data such as device and operating system information, IP address, Advertising ID, and aggregate app/ad interaction events (see section 5).</p>
+
+      <h2>4. Permissions and How They Are Used</h2>
+      <ul>
+        <li><strong>Camera (<code>CAMERA</code>)</strong> — optional (disabled by default and enabled only via Parent Mode), used solely to show the live AR camera background and detect surface regions locally on your device. No camera video stream or frames ever leave your device.</li>
+        <li><strong>Storage / Gallery (<code>WRITE_EXTERNAL_STORAGE</code> on Android 9 and below)</strong> — optional, used only when you tap <em>Take Photo</em> to save the captured simulation image to your device gallery.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>)</strong> — optional (Android 13+), used to receive general App updates or announcements via Firebase Cloud Messaging if you grant permission.</li>
+        <li><strong>Internet Access (<code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>)</strong> — used to load ads via Google AdMob, check for App updates, run Firebase services, and support Google Play In-App Review.</li>
+      </ul>
+      <p>The App does not access your contacts, microphone (audio recording), GPS location, call logs, or messages.</p>
+
+      <h2>5. Ads and Third-Party Services</h2>
+      <p>To support the development and maintenance of the App, Quman uses the following third-party services:</p>
+      <ul>
+        <li><strong>Google AdMob</strong> — displays ads (including app open, banner, interstitial ads after closing a Germpedia detail sheet, and optional rewarded video ads to hide banner ads for 10 minutes). This service may use your device's advertising ID and device information to serve ads, measure ad performance, and prevent fraud.</li>
+        <li><strong>Google Firebase (Analytics, Remote Config, Cloud Messaging)</strong> — helps us understand anonymous usage statistics, check for new app versions, and deliver general App notifications.</li>
+        <li><strong>Google Play In-App Review &amp; In-App Update</strong> — allows you to rate, review, and update the App directly through Google Play.</li>
+      </ul>
+      <ul>
+        <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+        <li>How Google uses data from partner apps: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
+        <li>Firebase Privacy &amp; Security: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+      </ul>
+      <p>For users in the European Economic Area (EEA), the United Kingdom, and other regions where required, the App displays a consent form (Google UMP) before serving ads, and privacy preferences can be updated anytime via <em>Privacy Options</em> in the App's Settings.</p>
+
+      <h2>6. How We Use Information</h2>
+      <p>Processed information is used solely to run the germ scanner simulation and Germpedia encyclopedia on your device, save your local UI and parent scenario preferences, maintain App stability and updates, and display ads to support ongoing App development.</p>
+
+      <h2>7. Storage and Security</h2>
+      <p>All App preferences, parent settings, and camera preview processing stay locally on your device. Network traffic to third-party services (Google AdMob, Firebase, &amp; Google Play) uses encrypted connections (HTTPS). We work to keep the App secure, but no method of storage or transmission is completely risk-free.</p>
+
+      <h2>8. Your Choices and Rights</h2>
+      <ul>
+        <li><strong>Managing system permissions</strong> — you can turn off Live Camera at any time inside Parent Mode, or revoke Camera, Storage, and Notification permissions in your Android device Settings.</li>
+        <li><strong>Managing ad preferences</strong> — open your device Settings &gt; Google &gt; Ads to opt out of ad personalization or reset/delete your advertising ID. Where applicable, you can also revisit your consent choices via <em>Privacy Options</em> in the App.</li>
+        <li><strong>Deleting local data</strong> — clear the App's storage in your device Settings or uninstall the App to delete all locally stored preferences.</li>
+        <li><strong>Rights over personal data</strong> — under applicable law (for example, Indonesia's Personal Data Protection Law and the GDPR in Europe), you may request access to, correction of, or deletion of your personal data. Because we do not store personal data on our servers, requests regarding Google ad/analytics data can be managed through your Google account/ad settings.</li>
+      </ul>
+
+      <h2>9. Children's Privacy &amp; Parental Guidance</h2>
+      <p>Quman is designed as a hygiene education tool for parents to use together with their children. Access to scenario controls and Live Camera activation is protected by a <strong>Parental Gate</strong>. We do not knowingly collect personal data (such as names, emails, photos, or location) from children under 13. If you are a parent or guardian and have questions or believe your child's personal data has been provided, please contact us so we can address it promptly.</p>
+
+      <h2>10. Changes to This Policy</h2>
+      <p>We may update this policy from time to time. The latest version will be shown on this page with its update date. By continuing to use the App after a change, you accept the updated policy.</p>
+
+      <h2>11. Contact Us</h2>
+      <p>If you have questions about this policy, contact:</p>
+      <p>devQ — Email: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <p class="muted">© 2026 devQ — Quman. Edukasi Kebersihan &amp; Simulasi Pemindai Kuman.</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+      });
+      document.getElementById('btn-id').classList.toggle('active', lang === 'id');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    // Default to English only if the device language is explicitly non-Indonesian English.
+    if ((navigator.language || '').toLowerCase().startsWith('en')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
