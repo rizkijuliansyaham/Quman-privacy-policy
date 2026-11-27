@@ -71,7 +71,7 @@
   <div class="wrap">
     <header>
       <h1>Kebijakan Privasi — Quman</h1>
-      <p class="muted">Terakhir diperbarui: 26 November 2026 · Last updated: November 26, 2026</p>
+      <p class="muted">Terakhir diperbarui: 27 November 2026 · Last updated: November 27, 2026</p>
       <div class="lang-toggle" role="group" aria-label="Language">
         <button id="btn-id" class="active" onclick="setLang('id')">Bahasa Indonesia</button>
         <button id="btn-en" onclick="setLang('en')">English</button>
@@ -88,29 +88,29 @@
         <li>Aplikasi tidak memerlukan akun atau login.</li>
         <li>Kami tidak meminta nama, email, nomor telepon, atau identitas pribadi lain untuk memakai Aplikasi.</li>
         <li>Kamera bersifat opsional (nonaktif secara bawaan) dan seluruh pemrosesan gambar dilakukan <strong>100% lokal di perangkatmu</strong> — tidak ada foto atau video yang diunggah ke server kami.</li>
-        <li>Aplikasi menampilkan iklan dari pihak ketiga (<strong>Google AdMob</strong>) dan menggunakan layanan <strong>Firebase</strong> untuk analitik anonim &amp; pembaruan aplikasi (lihat bagian 5).</li>
+        <li>Aplikasi tidak menampilkan iklan pasif (tanpa banner, native, interstisial, maupun App Open) dan <strong>tidak mengakses Advertising ID (<code>AD_ID</code>)</strong>. Satu-satunya format iklan adalah <strong>Rewarded Video opsional</strong> dari <strong>Google AdMob (Mode Ramah Anak)</strong> yang hanya dapat diakses orang tua di balik Gerbang Orang Tua, serta layanan <strong>Firebase</strong> untuk analitik anonim &amp; pembaruan aplikasi (lihat bagian 5).</li>
         <li>Kami tidak menjual data pribadimu.</li>
       </ul>
 
       <h2>3. Informasi yang Kami Kumpulkan</h2>
       <p><strong>Data yang kami kumpulkan sendiri.</strong> Kami tidak mengumpulkan atau menyimpan data pribadi pengguna di server milik kami. Karena tidak ada sistem login, kami tidak memiliki akun, profil, maupun riwayat pribadi pengguna.</p>
-      <p><strong>Data yang tersimpan di perangkatmu.</strong> Aplikasi menyimpan preferensi pengaturan secara lokal di perangkatmu, termasuk pilihan bahasa, tema tampilan, status audio on/off, status kamera live (AR), pengaturan skenario orang tua (hasil pertempuran, tingkat kepadatan kuman, area pindai, jumlah ketukan kalahkan kuman, dan percepatan gerak per ketukan), serta batas waktu jendela bebas banner sementara (10 menit). Data ini hanya berada di perangkatmu dan terhapus saat Aplikasi di-uninstall atau datanya dibersihkan.</p>
+      <p><strong>Data yang tersimpan di perangkatmu.</strong> Aplikasi menyimpan preferensi pengaturan secara lokal di perangkatmu, termasuk pilihan bahasa, tema tampilan, status audio on/off, status kamera live (AR), pengaturan skenario orang tua (hasil pertempuran, tingkat kepadatan kuman, area pindai, jumlah ketukan kalahkan kuman, dan percepatan gerak per ketukan), serta catatan batas waktu bermain harian (kuota akses gratis 10 menit per hari dan tambahan waktu yang dibuka orang tua). Data ini hanya berada di perangkatmu dan terhapus saat Aplikasi di-uninstall atau datanya dibersihkan.</p>
       <p><strong>Foto yang kamu ambil.</strong> Jika kamu menekan tombol <em>Ambil Foto</em>, gambar hasil simulasi disimpan langsung ke galeri perangkatmu sendiri (album <code>Quman</code>). Kami tidak mengunggah, melihat, maupun membagikan foto tersebut.</p>
-      <p><strong>Data yang diproses oleh pihak ketiga.</strong> Layanan pihak ketiga yang tertanam di Aplikasi (seperti Google AdMob dan Firebase) dapat mengumpulkan data teknis secara otomatis, seperti informasi perangkat dan sistem operasi, alamat IP, ID iklan perangkat (Advertising ID), serta data interaksi aplikasi/iklan secara agregat (lihat bagian 5).</p>
+      <p><strong>Data yang diproses oleh pihak ketiga.</strong> Layanan pihak ketiga yang tertanam di Aplikasi (seperti Google AdMob Mode Ramah Anak dan Firebase) dapat memproses data teknis terbatas secara otomatis, seperti informasi perangkat dan sistem operasi, alamat IP, serta data interaksi aplikasi/iklan secara agregat (lihat bagian 5). Izin Advertising ID (<code>AD_ID</code>) dan Privacy Sandbox (<code>ACCESS_ADSERVICES_*</code>) secara eksplisit dihapus dari Aplikasi sesuai Google Play Families Policy.</p>
 
       <h2>4. Izin Aplikasi dan Penggunaannya</h2>
       <ul>
         <li><strong>Kamera (<code>CAMERA</code>)</strong> — opsional (nonaktif secara bawaan dan hanya dapat diaktifkan melalui Mode Orang Tua), digunakan semata-mata untuk menampilkan pratinjau kamera AR dan mendeteksi area permukaan objek secara lokal di perangkat. Tidak ada aliran video atau gambar kamera yang dikirim keluar perangkat.</li>
         <li><strong>Penyimpanan / Galeri (<code>WRITE_EXTERNAL_STORAGE</code> pada Android 9 ke bawah)</strong> — opsional, hanya digunakan saat kamu memilih tombol <em>Ambil Foto</em> agar hasil tangkapan layar simulasi dapat disimpan ke galeri perangkatmu.</li>
         <li><strong>Notifikasi (<code>POST_NOTIFICATIONS</code>)</strong> — opsional (Android 13+), digunakan untuk menerima notifikasi informasi umum atau pembaruan Aplikasi melalui Firebase Cloud Messaging jika kamu mengizinkannya.</li>
-        <li><strong>Akses Internet (<code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>)</strong> — digunakan untuk memuat iklan melalui Google AdMob, memeriksa pembaruan Aplikasi, layanan Firebase, serta memfasilitasi fitur ulasan di Google Play.</li>
+        <li><strong>Akses Internet (<code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>)</strong> — digunakan untuk memuat iklan video reward opsional melalui Google AdMob saat diminta orang tua, memeriksa pembaruan Aplikasi, layanan Firebase, serta memfasilitasi fitur ulasan di Google Play.</li>
       </ul>
-      <p>Aplikasi tidak mengakses kontak, mikrofon (rekaman suara), lokasi GPS, log panggilan, maupun pesanmu.</p>
+      <p>Aplikasi tidak mengakses kontak, mikrofon (rekaman suara), lokasi GPS, log panggilan, pesan, biometrik (<code>USE_BIOMETRIC</code>/<code>USE_FINGERPRINT</code>), maupun Advertising ID (<code>AD_ID</code>).</p>
 
       <h2>5. Iklan dan Layanan Pihak Ketiga</h2>
-      <p>Untuk mendukung pengembangan dan pemeliharaan Aplikasi, Quman menggunakan layanan pihak ketiga berikut:</p>
+      <p>Untuk mendukung pengembangan dan pemeliharaan Aplikasi sambil tetap aman bagi anak, Quman menggunakan layanan pihak ketiga berikut:</p>
       <ul>
-        <li><strong>Google AdMob (Mode Ramah Anak)</strong> — menampilkan iklan yang dikonfigurasi dengan <code>tagForChildDirectedTreatment</code>, rating konten maksimal <strong>G</strong> (<em>General Audiences</em>), dan <strong>tanpa personalisasi iklan</strong> berbasis minat sesuai Google Play Families Policy. Format iklan meliputi banner, iklan native, interstisial saat menutup detail Germpedia, serta iklan video berbonus opsional untuk menyembunyikan banner selama 10 menit (tanpa iklan pembuka aplikasi / <em>App Open</em>). Layanan ini dapat menggunakan informasi teknis perangkat secara terbatas untuk menayangkan iklan ramah anak, mengukur performanya, dan mencegah penipuan.</li>
+        <li><strong>Google AdMob (Mode Ramah Anak — Rewarded Video Saja)</strong> — Quman menyediakan <strong>akses gratis terbuka selama 10 menit per hari</strong> tanpa iklan pasif (tanpa banner, iklan native, interstisial, maupun iklan pembuka aplikasi / <em>App Open</em>). Jika batas harian 10 menit tercapai, Aplikasi menampilkan pengingat batas harian; orang tua dapat memilih menambah waktu bermain (<strong>+10 menit</strong> dengan 1 iklan atau <strong>+30 menit</strong> dengan 2 iklan) hanya setelah menyelesaikan <strong>Gerbang Orang Tua (Parental Gate)</strong>. Seluruh permintaan iklan dikonfigurasi dengan <code>tagForChildDirectedTreatment</code>, rating konten maksimal <strong>G</strong> (<em>General Audiences</em>), <strong>tanpa personalisasi iklan</strong> berbasis minat, serta tanpa izin <code>AD_ID</code> maupun <code>ACCESS_ADSERVICES_*</code> sesuai Google Play Families Policy.</li>
         <li><strong>Google Firebase (Analytics, Remote Config, Cloud Messaging)</strong> — membantu kami memahami statistik penggunaan aplikasi secara anonim, memeriksa versi pembaruan, dan mengirimkan pemberitahuan umum terkait Aplikasi.</li>
         <li><strong>Google Play In-App Review &amp; In-App Update</strong> — memfasilitasi pemberian rating/ulasan dan pembaruan Aplikasi langsung melalui layanan resmi Google Play.</li>
       </ul>
@@ -130,13 +130,13 @@
       <h2>8. Pilihan dan Hakmu</h2>
       <ul>
         <li><strong>Mengelola izin sistem</strong> — kamu dapat mematikan Kamera Live kapan saja melalui Mode Orang Tua, atau mencabut izin Kamera, Penyimpanan, maupun Notifikasi melalui Setelan perangkat Android.</li>
-        <li><strong>Mengelola preferensi iklan</strong> — buka Setelan perangkat &gt; Google &gt; Iklan untuk menonaktifkan personalisasi iklan atau mereset/menghapus ID iklan perangkatmu. Di wilayah yang berlaku, kamu juga dapat mengubah persetujuan lewat menu <em>Opsi Privasi</em> di Aplikasi.</li>
+        <li><strong>Mengelola preferensi iklan</strong> — seluruh iklan di Aplikasi bersifat opsional (Rewarded Video di balik Gerbang Orang Tua) dan non-personalisasi tanpa menggunakan Advertising ID. Di wilayah yang berlaku, kamu juga dapat meninjau persetujuan lewat menu <em>Opsi Privasi</em> di Aplikasi.</li>
         <li><strong>Menghapus data lokal</strong> — hapus data Aplikasi melalui Setelan perangkat atau uninstall Aplikasi untuk menghapus seluruh preferensi yang tersimpan di perangkat.</li>
         <li><strong>Hak atas data pribadi</strong> — sesuai hukum yang berlaku (misalnya UU Pelindungan Data Pribadi di Indonesia dan GDPR di Eropa), kamu dapat meminta informasi, koreksi, atau penghapusan terkait data pribadimu. Karena kami tidak menyimpan data pribadi di server kami, permintaan terkait data iklan/analitik Google dapat dikelola melalui pengaturan akun/iklan Google.</li>
       </ul>
 
       <h2>9. Privasi Anak &amp; Peran Orang Tua</h2>
-      <p>Quman dirancang sebagai alat bantu edukasi kebersihan yang digunakan oleh orang tua bersama anak, dan kami berkomitmen mematuhi <strong>Google Play Families Policy</strong> serta <strong>COPPA</strong>. Akses ke pengaturan skenario dan aktivasi Kamera Live dilindungi oleh <strong>Gerbang Orang Tua (Parental Gate)</strong>, dan seluruh permintaan iklan Google AdMob ditandai sebagai konten ramah anak (<em>child-directed</em>) dengan rating konten <strong>G</strong> tanpa penargetan iklan berbasis perilaku. Kami tidak dengan sengaja mengumpulkan data pribadi (seperti nama, email, foto, atau lokasi) dari anak di bawah usia 13 tahun. Jika kamu orang tua atau wali dan memiliki pertanyaan atau meyakini adanya data pribadi anak yang terkirim, silakan hubungi kami agar kami dapat segera menanganinya.</p>
+      <p>Quman dirancang sebagai alat bantu edukasi kebersihan yang digunakan oleh orang tua bersama anak, dan kami berkomitmen mematuhi <strong>Google Play Families Policy</strong> serta <strong>COPPA</strong>. Aplikasi tidak menampilkan iklan pasif apa pun, membatasi akses gratis harian menjadi 10 menit/hari untuk menjaga kesehatan mata anak, serta melindungi pengaturan skenario, aktivasi Kamera Live, dan akses iklan Rewarded Video di balik <strong>Gerbang Orang Tua (Parental Gate)</strong>. Seluruh permintaan iklan Google AdMob ditandai sebagai konten ramah anak (<em>child-directed</em>) dengan rating konten <strong>G</strong>, tanpa penargetan berbasis perilaku, dan tanpa izin <code>AD_ID</code>. Kami tidak dengan sengaja mengumpulkan data pribadi (seperti nama, email, foto, atau lokasi) dari anak di bawah usia 13 tahun. Jika kamu orang tua atau wali dan memiliki pertanyaan atau meyakini adanya data pribadi anak yang terkirim, silakan hubungi kami agar kami dapat segera menanganinya.</p>
 
       <h2>10. Perubahan Kebijakan</h2>
       <p>Kami dapat memperbarui kebijakan ini dari waktu ke waktu. Versi terbaru akan ditampilkan di halaman ini beserta tanggal pembaruannya. Dengan terus memakai Aplikasi setelah perubahan, kamu dianggap menyetujui kebijakan yang diperbarui.</p>
@@ -156,29 +156,29 @@
         <li>The App does not require an account or login.</li>
         <li>We do not ask for your name, email, phone number, or other personal identity to use the App.</li>
         <li>The camera is optional (off by default) and all image processing runs <strong>100% locally on your device</strong> — no photos or videos are uploaded to our servers.</li>
-        <li>The App displays ads from a third party (<strong>Google AdMob</strong>) and uses <strong>Firebase</strong> for anonymous analytics &amp; app updates (see section 5).</li>
+        <li>The App shows no passive ads (no banner, native, interstitial, or App Open ads) and <strong>does not access Advertising ID (<code>AD_ID</code>)</strong>. The only ad format is an <strong>optional Rewarded Video</strong> from <strong>Google AdMob (Child-Directed Mode)</strong> placed behind a Parental Gate, alongside <strong>Firebase</strong> for anonymous analytics &amp; app updates (see section 5).</li>
         <li>We do not sell your personal data.</li>
       </ul>
 
       <h2>3. Information We Collect</h2>
       <p><strong>Data we collect ourselves.</strong> We do not collect or store personal user data on our own servers. Because there is no login system, we have no user accounts, profiles, or personal history.</p>
-      <p><strong>Data stored on your device.</strong> The App stores your preferences locally on your device, including language, theme, audio on/off state, live camera (AR) toggle, parent scenario settings (battle outcome, germ density, scan surface preset, taps to defeat a germ, and speed boost per tap), and the temporary ad-free banner window (10 minutes). This data stays on your device and is removed when you uninstall the App or clear its data.</p>
+      <p><strong>Data stored on your device.</strong> The App stores your preferences locally on your device, including language, theme, audio on/off state, live camera (AR) toggle, parent scenario settings (battle outcome, germ density, scan surface preset, taps to defeat a germ, and speed boost per tap), and daily play-time tracking (the 10-minute daily free quota and any parent-unlocked bonus time). This data stays on your device and is removed when you uninstall the App or clear its data.</p>
       <p><strong>Photos you capture.</strong> When you tap <em>Take Photo</em>, the composite simulation image is saved directly to your own device gallery (<code>Quman</code> album). We do not upload, view, or share your photos.</p>
-      <p><strong>Data processed by third parties.</strong> Third-party SDKs integrated into the App (such as Google AdMob and Firebase) may automatically collect technical data such as device and operating system information, IP address, Advertising ID, and aggregate app/ad interaction events (see section 5).</p>
+      <p><strong>Data processed by third parties.</strong> Third-party SDKs integrated into the App (such as Google AdMob in Child-Directed Mode and Firebase) may automatically process limited technical data such as device and operating system information, IP address, and aggregate app/ad interaction events (see section 5). Advertising ID (<code>AD_ID</code>) and Privacy Sandbox (<code>ACCESS_ADSERVICES_*</code>) permissions are explicitly removed from the App in compliance with Google Play's Families Policy.</p>
 
       <h2>4. Permissions and How They Are Used</h2>
       <ul>
         <li><strong>Camera (<code>CAMERA</code>)</strong> — optional (disabled by default and enabled only via Parent Mode), used solely to show the live AR camera background and detect surface regions locally on your device. No camera video stream or frames ever leave your device.</li>
         <li><strong>Storage / Gallery (<code>WRITE_EXTERNAL_STORAGE</code> on Android 9 and below)</strong> — optional, used only when you tap <em>Take Photo</em> to save the captured simulation image to your device gallery.</li>
         <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>)</strong> — optional (Android 13+), used to receive general App updates or announcements via Firebase Cloud Messaging if you grant permission.</li>
-        <li><strong>Internet Access (<code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>)</strong> — used to load ads via Google AdMob, check for App updates, run Firebase services, and support Google Play In-App Review.</li>
+        <li><strong>Internet Access (<code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>)</strong> — used to load optional rewarded video ads via Google AdMob when requested by a parent, check for App updates, run Firebase services, and support Google Play In-App Review.</li>
       </ul>
-      <p>The App does not access your contacts, microphone (audio recording), GPS location, call logs, or messages.</p>
+      <p>The App does not access your contacts, microphone (audio recording), GPS location, call logs, messages, biometrics (<code>USE_BIOMETRIC</code>/<code>USE_FINGERPRINT</code>), or Advertising ID (<code>AD_ID</code>).</p>
 
       <h2>5. Ads and Third-Party Services</h2>
-      <p>To support the development and maintenance of the App, Quman uses the following third-party services:</p>
+      <p>To support the development and maintenance of the App while keeping it child-safe, Quman uses the following third-party services:</p>
       <ul>
-        <li><strong>Google AdMob (Child-Directed Mode)</strong> — serves ads configured with <code>tagForChildDirectedTreatment</code>, a maximum content rating of <strong>G</strong> (<em>General Audiences</em>), and <strong>no personalized/interest-based advertising</strong> in compliance with Google Play's Families Policy. Ad formats are limited to banner, native banner, interstitial ads after closing a Germpedia detail sheet, and optional rewarded video ads to hide banner ads for 10 minutes (no App Open ads). This service may process limited technical device information to serve child-safe ads, measure ad performance, and prevent fraud.</li>
+        <li><strong>Google AdMob (Child-Directed Mode — Rewarded Video Only)</strong> — Quman provides <strong>10 minutes of free daily access</strong> with zero passive ads (no banner, native, interstitial, or App Open ads). Once the 10-minute daily limit is reached, the App displays a daily-limit reminder; parents may choose to add extra play time (<strong>+10 minutes</strong> for 1 ad or <strong>+30 minutes</strong> for 2 ads) only after passing a <strong>Parental Gate</strong>. All ad requests are configured with <code>tagForChildDirectedTreatment</code>, a maximum content rating of <strong>G</strong> (<em>General Audiences</em>), <strong>no personalized/interest-based advertising</strong>, and with <code>AD_ID</code> and <code>ACCESS_ADSERVICES_*</code> permissions removed in compliance with Google Play's Families Policy.</li>
         <li><strong>Google Firebase (Analytics, Remote Config, Cloud Messaging)</strong> — helps us understand anonymous usage statistics, check for new app versions, and deliver general App notifications.</li>
         <li><strong>Google Play In-App Review &amp; In-App Update</strong> — allows you to rate, review, and update the App directly through Google Play.</li>
       </ul>
@@ -198,13 +198,13 @@
       <h2>8. Your Choices and Rights</h2>
       <ul>
         <li><strong>Managing system permissions</strong> — you can turn off Live Camera at any time inside Parent Mode, or revoke Camera, Storage, and Notification permissions in your Android device Settings.</li>
-        <li><strong>Managing ad preferences</strong> — open your device Settings &gt; Google &gt; Ads to opt out of ad personalization or reset/delete your advertising ID. Where applicable, you can also revisit your consent choices via <em>Privacy Options</em> in the App.</li>
+        <li><strong>Managing ad preferences</strong> — all ads in the App are optional (Rewarded Video behind a Parental Gate) and non-personalized without using Advertising ID. Where applicable, you can also revisit your consent choices via <em>Privacy Options</em> in the App.</li>
         <li><strong>Deleting local data</strong> — clear the App's storage in your device Settings or uninstall the App to delete all locally stored preferences.</li>
         <li><strong>Rights over personal data</strong> — under applicable law (for example, Indonesia's Personal Data Protection Law and the GDPR in Europe), you may request access to, correction of, or deletion of your personal data. Because we do not store personal data on our servers, requests regarding Google ad/analytics data can be managed through your Google account/ad settings.</li>
       </ul>
 
       <h2>9. Children's Privacy &amp; Parental Guidance</h2>
-      <p>Quman is designed as a hygiene education tool for parents to use together with their children, and we are committed to complying with <strong>Google Play's Families Policy</strong> and <strong>COPPA</strong>. Access to scenario controls and Live Camera activation is protected by a <strong>Parental Gate</strong>, and all Google AdMob ad requests are tagged as child-directed with a <strong>G</strong> content rating and no behavioral ad targeting. We do not knowingly collect personal data (such as names, emails, photos, or location) from children under 13. If you are a parent or guardian and have questions or believe your child's personal data has been provided, please contact us so we can address it promptly.</p>
+      <p>Quman is designed as a hygiene education tool for parents to use together with their children, and we are committed to complying with <strong>Google Play's Families Policy</strong> and <strong>COPPA</strong>. The App shows no passive ads, includes a 10-minute daily free play limit to encourage healthy screen habits, and protects scenario controls, Live Camera activation, and optional Rewarded Video ads behind a <strong>Parental Gate</strong>. All Google AdMob ad requests are tagged as child-directed with a <strong>G</strong> content rating, no behavioral ad targeting, and with the <code>AD_ID</code> permission removed. We do not knowingly collect personal data (such as names, emails, photos, or location) from children under 13. If you are a parent or guardian and have questions or believe your child's personal data has been provided, please contact us so we can address it promptly.</p>
 
       <h2>10. Changes to This Policy</h2>
       <p>We may update this policy from time to time. The latest version will be shown on this page with its update date. By continuing to use the App after a change, you accept the updated policy.</p>
